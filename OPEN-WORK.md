@@ -8,7 +8,7 @@ revisit: 2026-12-08
 health: green
 plugin: none
 walked: s426 (2026-11-17)
-last_session: s465 (2026-11-26)
+last_session: s485 (2026-11-30)
 ---
 Where it stands: **LIVE — the AI resources board** (built s339, fixed + refined s343): private page https://claude.ai/artifact/QRqdycfrDskhw9X4zBtZvr, pinned in Shaun's claude.ai sidebar (phone), plus the Acer LEFT-monitor kiosk; hourly job `scripts/ai_dashboard/` in the Ops repo (LaunchAgent `com.stratus.ai-dashboard`) → Notion page "AI dashboard data" → the page. Four tiles: usage + credits · retirements · system health · Claude Code sessions. **Shaun's KPI ideas / tweaks land in `NOTES.md` § Board ideas (KPI wishlist)** — the one place. The old Next.js app (`ops.stratus-holdings.com`) was **retired 2026-10-26 (s343)**: Vercel project deleted, DNS record removed, and the Next.js code deleted s344 (`projects/OpsDashboard/app/` no longer exists); a one-line build history stays below. **s347 (10-28):** the Acer kiosk copy now opens a tile on click (all rows, closes on click / Esc / 90 s); the three Acer wall displays restart nightly at 04:47 (`scripts/acer-wallboards/`).
 
@@ -31,12 +31,12 @@ Names from `SysRef/registries/document-names.yaml` (s449).
 
 ## Recently done
 - #8 Credits morning poll built + merged: `scripts/credit_poll.py` polls Firecrawl, OpenRouter, Tavily, context.dev at morning-prep Leg 1h → `SysRef/state/credit-poll.jsonl`; Sync Up 💳 line only when a pool runs out within 7 days before it refills; Usage-tile balance rows; Anthropic + OpenAI stay on the Monday credits nag (no balance API); open F3 (Tavily reset assumed the 1st) stays in row #8 (s463 build, s465 review fixes + merge, ops `fece76401`)
+- CodeBurn slice held to the 12-08 revisit (Shaun) (s485)
 - Attention-cue memo + telemetry plan; Shaun yes to all four leans; builds queued, not started (s462)
 - #3 + #5 decisions made (Shaun 2026-11-25, yes to all four leans); builds queued as #3a–#3c and #8, not started (s461)
 - Row #1 closed: app retired s343, code deleted s344; ideas combed into NOTES § Board ideas (s444 audit; closed s343)
 - Walked onto template v3; Active → Warm, revisit 2026-12-08: write the Notion Dashboard plan or drop it (s426)
 - Evidence check: row 7 closed — board batch ① shipped s344 (s420)
-- Notion Dashboard spec approved; build plan next (s369)
 
 ## Build status (historical)
 
