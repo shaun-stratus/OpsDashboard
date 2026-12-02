@@ -23,7 +23,7 @@ Names from `SysRef/registries/document-names.yaml` (s449).
 | report: telemetry lanes plan | `2026-11-25-telemetry-lanes-plan.md` | the monitoring plan, the credits poll plan |
 
 ## Next up
-0. **Notion Dashboard (s363):** spec approved s369; **build plan written 2026-12-01 (14 tasks, 10 open questions at its foot) → `docs/superpowers/plans/2026-12-01-notion-dashboard.md`; waits for Shaun's go** → spec `docs/superpowers/specs/2026-11-01-notion-dashboard-design.md`
+0. **Notion Dashboard (s363):** spec approved s369; **build plan written 2026-12-01 (14 tasks, 10 open questions at its foot) → `docs/superpowers/plans/2026-12-01-notion-dashboard.md`; GO (Shaun s491): build starts right after the rung 18 bookend sitting, sources adjusted to the board shape decided there; the plan's Open Questions (none block starting) get walked at build time** → spec `docs/superpowers/specs/2026-11-01-notion-dashboard-design.md`
 1. Usage tile: the tile already reads the status line's rate-limit snapshot + credit ledger (`scripts/ai_dashboard/usage.py`); open only: do we also want server-side reads of Claude's usage endpoint? (needs the Claude sign-in token)
 2. #4 Command Centre slice: feed CodeBurn JSON into the board, build only the gaps — held to the 12-08 revisit (Shaun s485)
 3. #3 Attention line (#3a): approved + queued, start when Shaun says go
