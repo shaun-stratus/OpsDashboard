@@ -25,7 +25,7 @@ Names from `SysRef/registries/document-names.yaml` (s449).
 ## Next up
 0. **Notion Dashboard (s363):** spec approved s369; **build plan written 2026-12-01 (14 tasks, 10 open questions at its foot) → `docs/superpowers/plans/2026-12-01-notion-dashboard.md`; GO (Shaun s491): build starts right after the rung 18 bookend sitting, sources adjusted to the board shape decided there; the plan's Open Questions (none block starting) get walked at build time** → spec `docs/superpowers/specs/2026-11-01-notion-dashboard-design.md`
 1. Usage tile: reads the status line's rate-limit snapshot + credit ledger (`scripts/ai_dashboard/usage.py`); server-side usage reads DROPPED (container walk D2, s497: snapshot + credits poll enough, CodeBurn covers the rest)
-2. #4 Command Centre slice: **APPROVED SHAPE (Shaun s497): CodeBurn feeds the board + build only the gaps (tool delays, edit acceptance, session outcomes) for a complete picture**; held to the 12-08 revisit; CC vets CodeBurn first (safety/install, no build)
+2. #4 Command Centre slice: **APPROVED SHAPE (Shaun s497): CodeBurn feeds the board + build only the gaps (tool delays, edit acceptance, session outcomes) for a complete picture**; held to the 12-08 revisit; CC vets CodeBurn first (safety/install, no build) · outside check = Duet T187 (s497, `docs/drafts/2026-12-04-duet-batch-t186-t191.md`)
 3. #3 Attention line (#3a): approved + queued, start when Shaun says go
 4. **#3b Reservoir rows, then #3c Projects tile** — ⏸ approved + queued (Shaun 2026-11-25), start only when he says go (~1 session together), after #3a → `2026-11-25-attention-cue-memo.md` § 5–6
 
